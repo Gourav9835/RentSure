@@ -3,7 +3,7 @@
 .env.*
 !.env.example
 
-# Node.js
+# Node
 node_modules/
 npm-debug.log*
 dist/
@@ -17,12 +17,12 @@ target/
 .idea/
 *.iml
 
-# Logs
-*.log
-
-# OS
+# Operating system
 .DS_Store
 Thumbs.db
+
+# Logs
+*.log
 
 # Local uploads
 uploads/
@@ -32,5 +32,5 @@ uploads/
 *.key
 secrets/
 
-# Database backups
+# Database dumps
 *.sql.bak
